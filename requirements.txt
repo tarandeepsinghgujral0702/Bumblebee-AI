@@ -1,1 +1,8 @@
-streamlit (new line) python-dotenv (new line) google-genai (new line) pypdf (new line) pillow (new line) gTTS (new line) requests (new line) beautifulsoup4
+streamlit
+python-dotenv
+google-genai
+pypdf
+pillow
+gTTS
+requests
+beautifulsoup4
